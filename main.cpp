@@ -3,6 +3,8 @@
 #include "mapmodel.h"
 #include "mapdelegate.h"
 
+//тут ахуеть какие важные изменения 
+
 
 int main(int argc, char *argv[])
 {
